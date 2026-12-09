@@ -14,6 +14,9 @@ An experimental formalization of the algebraic structure of metastability in dis
 
 **New in v3 (Audit Refinement):** Following rigorous mathematical review, we clarified the scope of spectral vs. dynamical results. The **trajectory bounds** (`trajectory_closure_bound`, `NCD_uniform_error_bound`) are valid for ALL generators, including non-reversible systems. Spectral eigenvalue matching (`spectral_stability_reversible`) requires reversibility. The trajectory-based results are the foundation for a physics of emergence.
 
+**New in `SGC.Bio` (`src/SGC/Bio/`):** Machine-checked formal certification of `CellGemma ⋉ sgc_sheaf` (`HermiteWasserstein.lean`, `CayleySheaf.lean`, `SemidirectB1.lean`, `Statement.lean`, `DEVIATIONS.md`) — 16 sorry-free theorems under standard Lean axioms only (`Lean v4.25.2` / `Mathlib v4.25.2`).
+Companion empirical repository, 20-seed Active CEGIS benchmark, and 9-page preprint (`paper/main.pdf`): [github.com/JasonShroyer/sgc-bio](https://github.com/JasonShroyer/sgc-bio) ([`paper/main.pdf`](https://github.com/JasonShroyer/sgc-bio/blob/main/paper/main.pdf)).
+
 ---
 
 ## The Four Pillars of Formalization
